@@ -227,3 +227,6 @@ __marimo__/
 train.csv
 val.csv
 test.csv
+
+# macOS
+.DS_Store
