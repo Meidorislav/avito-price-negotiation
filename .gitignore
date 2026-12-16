@@ -233,3 +233,6 @@ test.csv
 
 # Local model checkpoints
 /checkpoints/
+
+# Local submission
+/answer.csv
