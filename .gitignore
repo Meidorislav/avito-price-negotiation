@@ -230,3 +230,9 @@ test.csv
 
 # macOS
 .DS_Store
+
+# Local model checkpoints
+/checkpoints/
+
+# Local submission
+/answer.csv
